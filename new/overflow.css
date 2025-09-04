@@ -1,0 +1,40 @@
+.scroll{
+
+    background-color: palevioletred;
+    height: 100px;
+    width: 100px;
+    overflow: scroll;
+}
+.auto{
+
+    background-color: palevioletred;
+    height: 100px;
+    width: 100px;
+    overflow:  auto;
+}
+.clip{
+
+    background-color: palevioletred;
+    height: 100px;
+    width: 100px;
+    overflow: clip;
+}
+.visible{
+
+    background-color: palevioletred;
+    height: 100px;
+    width: 100px;
+    overflow: visible;
+}
+.hidden{
+
+    background-color: palevioletred;
+    height: 100px;
+    width: 100px;
+    overflow: hidden;
+}
+body{
+
+    display: flex;
+    justify-content: space-between;
+}

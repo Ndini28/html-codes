@@ -1,0 +1,122 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  display: block;
+}
+#container{
+
+    height: 200px;
+    width:200px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+}
+#container div{
+
+height: 30px;
+width: 30px;
+
+
+
+}
+#container1{
+
+   height: 200px;
+   width:200px;
+   border: 2px solid black;
+   display: flex;
+   flex-direction: column;
+}
+#container1 div{
+
+height: 30px;
+width: 30px;
+
+
+
+}
+#container2{
+
+   height: 200px;
+   width:200px;
+   border: 2px solid black;
+   display: flex;
+   flex-direction: row-reverse;
+}
+#container2 div{
+
+height: 30px;
+width: 30px;
+
+
+
+}
+#container3{
+
+   height: 200px;
+   width:200px;
+   border: 2px solid black;
+   display: flex;
+   flex-direction: column-reverse;
+}
+#container3 div{
+
+height: 30px;
+width: 30px;
+
+
+
+}
+#box{
+
+   height: 200px;
+   width:200px;
+   border: 2px solid black;
+   display: flex;
+   flex-wrap: wrap;
+}
+#box div{
+
+height: 30px;
+width: 30px;
+
+
+
+}
+#box1{
+
+   height: 200px;
+   width:200px;
+   border: 2px solid black;
+   display: flex;
+   flex-wrap: nowrap;
+   
+}
+#box1 div{
+
+height: 30px;
+width: 30px;
+
+
+
+}
+#box2{
+
+   height: 200px;
+   width:200px;
+   border: 2px solid black;
+   display: flex;
+   flex-wrap: wrap-reverse;
+ 
+}
+#box2 div{
+
+height: 30px;
+width: 30px;
+
+
+
+}
+
+
+

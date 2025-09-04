@@ -1,0 +1,15 @@
+body{
+
+     counter-reset:section;
+     color: palevioletred;
+}
+
+h2::before{
+
+     counter-increment: section;
+     
+     content: "Section " counter(section) ": ";
+}
+
+
+ 

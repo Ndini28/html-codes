@@ -1,0 +1,23 @@
+.main{
+    height: 800px;
+    width: 300px;
+    border: 2px solid orange;
+    display: flex;
+    padding: 15px;
+    position: relative;
+    
+}
+.main1{
+    height: 50px;
+    width: 40px;
+    position: sticky;
+    top: 10px;
+}
+.main2{
+    height: 50px;
+    width: 40px;
+}
+.main3{
+    height: 50px;
+    width: 40px;
+}

@@ -1,0 +1,15 @@
+ div p{
+    background-color: aqua;
+}
+
+/* div > p{
+    background-color: ;
+}
+
+div + p{
+    background-color: chocolate;
+}
+
+div ~ p{
+    background-color: palevioletred;
+} */

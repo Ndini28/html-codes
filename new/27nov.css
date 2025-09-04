@@ -1,0 +1,40 @@
+body{
+    background-color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+
+    letter-spacing: 0.3em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0,0.5);
+}
+p{
+    color: aquamarine;
+    text-align: justify;
+    text-decoration-line: underline overline;
+    text-decoration-color: black;
+    text-transform: uppercase;
+    text-indent: 2em;
+    line-height: 1.5;
+    word-spacing: 10px;
+    font-size: 13px;
+    font-weight:bold ;
+
+    
+}
+.pp{
+    color: #efe7ef; ;
+}
+.pp2{
+    color: rgb(226,0,0),;
+
+}
+.pp3{
+    color: hsl(0,100%,50%);
+}
+a{
+    text-decoration-style: dashed;
+    text-decoration-thickness: 2px;
+    text-decoration: underline red dashed;
+
+text-decoration-line: underline;
+}

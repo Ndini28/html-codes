@@ -1,0 +1,23 @@
+
+body{
+    color: crimson;
+}
+
+
+p.uppercase{
+
+    text-transform: uppercase;
+
+}
+
+p.lowecase{
+
+    text-transform: lowercase;
+
+}
+
+p.capitalize{
+
+    text-transform: capitalize;
+
+}

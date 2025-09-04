@@ -1,0 +1,26 @@
+/* img{
+    height: 100px;
+    width: 200px;
+    float: left;
+    margin: 0 0 10px 10px;
+}
+img{
+    height: 100px;
+    width: 200px;
+    float: right;
+    margin: 0 0 10px 10px;
+} */
+
+img{
+    height: 100px;
+    width: 200px;
+    float: inherit;
+    margin: 0 0 10px 10px;
+}
+
+/* img{
+    height: 100px;
+    width: 200px;
+    float: none;
+    margin: 0 0 10px 10px;
+} */

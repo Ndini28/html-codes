@@ -1,0 +1,140 @@
+*{
+  margin: 0px;
+  padding: 0px;
+
+
+}
+.main{
+ width: 100vw;
+ height: 70px;
+ border: 2px solid ghostwhite;
+ display: flex;
+
+
+
+}
+.box1{
+
+width: 50%;
+height: 100%;
+display: flex;
+justify-content: flex-end;
+
+}
+.logo{
+
+
+  width: 15%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+}
+img{
+
+   
+   width: 70px;
+
+
+}
+.container{
+
+  width: 90%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+
+
+
+.container a{
+ /* font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+ Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+ color:rgb(24, 21, 21);
+font-size: 13px;
+font-weight: bold;
+text-decoration: none;
+
+
+
+}
+sup{
+
+  color: red;
+  font-size: 10px;
+}
+
+.box2{
+
+  height: 100%;
+  width: 50%;
+  display:flex;
+}
+
+.inputbox{
+
+
+  width: 70%;
+  height: 100%;
+
+}
+.field{
+  display: flex;
+}
+
+#icon{
+  position: absolute;
+  margin-top: 25px;
+  margin-left: 35px;
+
+}
+input{
+  width: 80%;
+  height: 6vh;
+  padding-left: 40px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+  margin-left: 30px;
+  border: none;
+  background-color: ghostwhite;
+}
+
+input:focus{
+  outline: none;
+  background-color: white;
+  border: 1px solid gainsboro;
+
+}
+.icons{
+
+  width: 30%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+}
+.profile{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wish{
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bag{
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+
+}

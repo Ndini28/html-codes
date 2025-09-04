@@ -1,0 +1,38 @@
+.container{
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  grid-template-rows:  100px 100px 100px;
+  gap: 10px;
+  height: 35px;
+  border: 20px solid black;
+  
+}
+
+.item1{
+
+    justify-self: start;
+    align-self: start;
+    background-color: pink;
+
+}
+.item2{
+
+    justify-self: end;
+    align-self: end;
+    background-color: cyan;
+}
+.item3{
+    
+justify-self: center;
+align-self: center;
+background-color: plum;
+
+}
+
+.item4{
+
+justify-self: stretch;
+align-self: stretch;
+background-color: cornflowerblue;
+
+}

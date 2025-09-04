@@ -1,0 +1,90 @@
+*{
+
+    margin: 0px;
+    padding: 0px;
+    display: inline-block;
+    
+}
+#box1{
+
+    height: 200px;
+    width:500px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center ;
+    
+ }
+ #box1 div{
+ 
+ 
+ 
+ }
+ #box2{
+
+    height: 200px;
+    width:500px;
+    border: 2px solid black;
+    display: flex;
+    align-items: start;
+    
+ }
+ #box2 div{
+ 
+ 
+ 
+ 
+ }
+ #box3{
+
+    height: 200px;
+    width:500px;
+    border: 2px solid black;
+    display: flex;
+    align-items: end;
+    
+ }
+ #box3 div{
+ 
+ 
+ 
+ }
+ #box4{
+
+    height: 200px;
+    width:500px;
+    border: 2px solid black;
+    display: flex;
+    align-items: stretch;
+    
+ }
+ #box4 div{
+ 
+ 
+ 
+ }
+ #box5{
+
+    height: 200px;
+    width:500px;
+    border: 2px solid black;
+    display: flex;
+    align-items: baseline;
+
+    
+ }
+ #box5{
+
+
+ }
+
+
+
+
+
+
+
+
+
+
+
+
